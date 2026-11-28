@@ -1,0 +1,185 @@
+
+.navbar {
+  position: fixed;
+  z-index: 20;
+  inset: 0 0 auto;
+  padding: 12px 24px;
+  border-bottom: 1px solid transparent;
+  transition: padding .25s ease, border-color .25s ease, background .25s ease;
+}
+
+.navbar-scrolled {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-color: var(--line);
+  background: color-mix(in srgb, var(--page) 82%, transparent);
+  backdrop-filter: blur(20px);
+}
+
+.nav-inner {
+  width: min(1120px, 100%);
+  height: 56px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+/* MedHelp Logo */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand img {
+  height: 154px;
+  width: auto;
+  max-width: 190px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.2vw, 30px);
+}
+
+.nav-links > a,
+.nav-login {
+  color: var(--muted);
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: color .2s ease;
+}
+
+.nav-links > a:hover,
+.nav-login:hover {
+  color: var(--text);
+}
+
+/* Right Actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-shrink: 0;
+}
+
+.nav-actions .button {
+  min-height: 39px;
+  padding: 0 14px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.theme-toggle,
+.menu-toggle {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: transparent;
+  cursor: pointer;
+  transition: color .2s, background .2s;
+}
+
+.theme-toggle:hover,
+.menu-toggle:hover {
+  color: var(--text);
+  background: var(--surface-strong);
+}
+
+.menu-toggle,
+.mobile-actions {
+  display: none;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .navbar {
+    padding-inline: 20px;
+  }
+
+  .brand img {
+    height: 48px;
+    max-width: 160px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links > a {
+    font-size: 11px;
+  }
+
+  .nav-actions {
+    gap: 11px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 740px) {
+  .nav-inner {
+    gap: 12px;
+  }
+
+  .brand img {
+    height: 46px;
+    max-width: 155px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 1px);
+    left: 0;
+    right: 0;
+    display: none;
+    align-items: stretch;
+    padding: 16px 20px 20px;
+    border-bottom: 1px solid var(--line);
+    background: color-mix(in srgb, var(--page) 95%, transparent);
+    backdrop-filter: blur(20px);
+  }
+
+  .nav-links.nav-open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .nav-links > a {
+    padding: 10px 4px;
+    font-size: 14px;
+  }
+
+  .nav-actions > .nav-login,
+  .nav-actions > .nav-signup {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: grid;
+  }
+
+  .mobile-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-top: 13px;
+    border-top: 1px solid var(--line);
+  }
+}

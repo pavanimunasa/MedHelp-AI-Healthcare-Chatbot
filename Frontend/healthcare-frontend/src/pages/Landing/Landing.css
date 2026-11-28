@@ -1,0 +1,30 @@
+.site-shell {
+  --page: #080d18;
+  --surface: #0e1625;
+  --surface-strong: #111c2e;
+  --text: #f5f7fb;
+  --muted: #9aa8bd;
+  --line: rgba(159, 180, 214, .13);
+  --blue: #3b82f6;
+  --green: #10b981;
+  --purple: #8b5cf6;
+  color: var(--text);
+  background: var(--page);
+  overflow: clip;
+  transition: background .35s ease, color .35s ease;
+}
+.theme-light { --page: #f5f8ff; --surface: #fff; --surface-strong: #edf3fd; --text: #10192a; --muted: #63718a; --line: rgba(36, 56, 90, .13); }
+.section { padding: 104px 24px; }
+.section-inner { width: min(1120px, 100%); margin: 0 auto; }
+.section-heading { max-width: 680px; margin: 0 auto 48px; text-align: center; }
+.eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #77a8ff; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.eyebrow::before { width: 18px; height: 1px; content: ''; background: currentColor; }
+.section-heading h2 { margin: 15px 0 14px; font: 700 clamp(30px, 4vw, 46px)/1.13 'Manrope', sans-serif; letter-spacing: -.045em; }
+.section-heading p { max-width: 580px; margin: 0 auto; color: var(--muted); font-size: 15px; line-height: 1.75; }
+.button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 10px; padding: 0 20px; border: 1px solid transparent; border-radius: 12px; color: #fff; background: var(--blue); text-decoration: none; font-size: 13px; font-weight: 700; transition: transform .22s ease, box-shadow .22s ease, background .22s ease; }
+.button:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(59,130,246,.28); }
+.button-secondary { border-color: var(--line); color: var(--text); background: rgba(255,255,255,.035); }
+.button-secondary:hover { background: rgba(255,255,255,.075); box-shadow: none; }
+.surface-card { border: 1px solid var(--line); border-radius: 20px; background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.018)); box-shadow: 0 24px 70px rgba(0,0,0,.16); backdrop-filter: blur(18px); }
+@media (max-width: 700px) { .section { padding: 76px 20px; }.section-heading { margin-bottom: 34px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }

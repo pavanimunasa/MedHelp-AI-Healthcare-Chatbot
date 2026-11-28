@@ -1,0 +1,15 @@
+.footer{padding:58px 24px 20px;border-top:1px solid var(--line);background:#070b13}.theme-light .footer{background:#eaf0fa}.footer-main{display:grid;grid-template-columns:1.35fr .75fr .75fr 1.4fr;gap:40px;width:min(1120px,100%);margin:0 auto 46px}.footer-brand{font-size:19px}.footer-brand-column>p{max-width:230px;margin:17px 0;color:#8492a8;font-size:11px;line-height:1.8}.social-links{display:flex;gap:8px;margin-top:20px}.social-links a{width:30px;height:30px;display:grid;place-items:center;border:1px solid rgba(159,180,214,.15);border-radius:9px;color:#a8b7cd;text-decoration:none;font-size:10px;font-weight:700;transition:color .2s,border .2s}.social-links a:hover{color:#fff;border-color:#3b82f6}.footer-links,.footer-newsletter{display:flex;flex-direction:column;align-items:flex-start}.footer h3{margin:4px 0 16px;color:var(--text);font:700 11px 'Manrope',sans-serif}.footer-links a{margin:0 0 12px;color:#8593a9;text-decoration:none;font-size:10px;transition:color .2s}.footer-links a:hover,.footer-bottom a:hover{color:#8ab2ff}.footer-newsletter>p{margin:-5px 0 10px;color:#8593a9;font-size:10px;line-height:1.7}.footer-email{margin-bottom:13px;color:#93b5ed;text-decoration:none;font-size:10px}.footer-email:hover{text-decoration:underline}.newsletter-form{width:100%;display:flex;gap:6px;padding:4px;border:1px solid rgba(159,180,214,.16);border-radius:11px;background:rgba(255,255,255,.025)}.newsletter-form input{width:100%;min-width:0;padding:0 8px;border:0;outline:0;color:var(--text);background:transparent;font-size:10px}.newsletter-form input::placeholder{color:#74839a}.newsletter-form button{width:31px;height:31px;flex:0 0 auto;display:grid;place-items:center;border:0;border-radius:8px;color:#fff;background:#3b82f6;cursor:pointer}.newsletter-success{margin-top:9px;color:#4dd4ab;font-size:10px}.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px;width:min(1120px,100%);margin:auto;padding-top:18px;border-top:1px solid rgba(159,180,214,.12);color:#748198;font-size:9px}.footer-bottom a{color:#94a3b8;text-decoration:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:850px){.footer-main{grid-template-columns:1fr 1fr;gap:35px}.footer-brand-column{grid-row:span 2}.footer-newsletter{grid-column:2}.footer-bottom{flex-wrap:wrap}.footer-disclaimer{order:3;flex-basis:100%}}
+@media(max-width:520px){.footer{padding:43px 20px 18px}.footer-main{grid-template-columns:1fr 1fr;gap:27px 20px}.footer-brand-column{grid-row:auto;grid-column:1/-1}.footer-newsletter{grid-column:1/-1}.footer-bottom{align-items:flex-start;flex-direction:column;gap:11px}.footer-disclaimer{order:0}}
+.footer-logo{
+    display:inline-flex;
+    align-items:center;
+    text-decoration:none;
+}
+
+.footer-logo-image{
+    width:180px;
+    height:auto;
+    display:block;
+    object-fit:contain;
+}

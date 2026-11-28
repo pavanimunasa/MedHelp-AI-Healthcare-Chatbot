@@ -1,0 +1,198 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install Framer Motion",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"install",
+				"framer-motion"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Build MedHelp frontend",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Lint MedHelp frontend",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Preview MedHelp frontend",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"run",
+				"dev",
+				"--",
+				"--host",
+				"127.0.0.1"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Final MedHelp lint",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify MedHelp build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Add MedHelp navbar logo asset",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"-e",
+				"require('fs').copyFileSync('C:\\\\Users\\\\pavan\\\\AppData\\\\Roaming\\\\Code\\\\agentSessionData\\\\af733c81-dc3d-4f47-81a4-f693e6ae126f\\\\attachments\\\\97abd4d4-3f94-49f5-bad5-870785937acc\\\\Pasted Image.png', 'E:\\\\ai-healthcare-chatbot\\\\Frontend\\\\healthcare-frontend\\\\src\\\\assets\\\\medhelp-logo.png')"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Copy MedHelp logo asset",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"-e",
+				"require(\"fs\").copyFileSync(\"C:\\\\Users\\\\pavan\\\\AppData\\\\Roaming\\\\Code\\\\agentSessionData\\\\af733c81-dc3d-4f47-81a4-f693e6ae126f\\\\attachments\\\\97abd4d4-3f94-49f5-bad5-870785937acc\\\\Pasted Image.png\", \"E:\\\\ai-healthcare-chatbot\\\\Frontend\\\\healthcare-frontend\\\\src\\\\assets\\\\medhelp-logo.png\")"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Copy logo image to assets",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/c",
+				"copy",
+				"/Y",
+				"C:\\Users\\pavan\\AppData\\Roaming\\Code\\agentSessionData\\af733c81-dc3d-4f47-81a4-f693e6ae126f\\attachments\\97abd4d4-3f94-49f5-bad5-870785937acc\\Pasted Image.png",
+				"E:\\ai-healthcare-chatbot\\Frontend\\healthcare-frontend\\src\\assets\\medhelp-logo.png"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify Vite dev startup",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"run",
+				"dev",
+				"--",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"5174",
+				"--strictPort"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Build after Vite config fix",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Start Vite after fix",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"Frontend\\healthcare-frontend",
+				"run",
+				"dev",
+				"--",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"5174",
+				"--strictPort",
+				"--bypass-lock"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stop verified Vite process",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$c = Get-NetTCPConnection -LocalPort 5174 -State Listen | Select-Object -First 1; if ($c) { Stop-Process -Id $c.OwningProcess -Force; Write-Output ('Stopped Vite PID ' + $c.OwningProcess) }"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stop verified Vite process by PID",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$c=Get-NetTCPConnection -LocalPort 5174 -State Listen | Select-Object -First 1; if ($c) { Stop-Process -Id $c.OwningProcess -Force; $c.OwningProcess }"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
