@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Navbar from '../../components/Navbar/Navbar.jsx'
-import LoginModal from '../../components/LoginPage/Login.jsx'
+import LoginModal from '../../pages/LoginPage/Login.jsx'
 import Hero from '../../components/Hero/Hero.jsx'
 import TrustedBy from '../../components/TrustedBy/TrustedBy.jsx'
 import Stats from '../../components/Stats/Stats.jsx'

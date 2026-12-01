@@ -35,12 +35,10 @@ function Navbar({ lightTheme, onThemeToggle, onLoginClick }) {
     >
       <div className="nav-inner">
 
-        {/* MedHelp Logo */}
         <a className="brand" href="#home" aria-label="MedHelp home">
           <img src={medhelpLogo} alt="MedHelp AI Healthcare Chatbot" />
         </a>
 
-        {/* Navigation Links */}
         <nav
           className={`nav-links${menuOpen ? ' nav-open' : ''}`}
           aria-label="Main navigation"
@@ -73,7 +71,6 @@ function Navbar({ lightTheme, onThemeToggle, onLoginClick }) {
           </div>
         </nav>
 
-        {/* Right Side Actions */}
         <div className="nav-actions">
 
           <button

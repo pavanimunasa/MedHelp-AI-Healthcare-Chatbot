@@ -231,7 +231,7 @@ function LoginModal({ isOpen, onClose }) {
                 <button
                   className="login-text-button"
                   type="button"
-                  onClick={() => showUnavailableMessage('Password reset')}
+                  onClick={() => window.location.assign('/forgot-password')}
                 >
                   Forgot Password?
                 </button>
@@ -285,7 +285,7 @@ function LoginModal({ isOpen, onClose }) {
                 <button
                   className="login-text-button"
                   type="button"
-                  onClick={() => showUnavailableMessage('Sign up')}
+                  onClick={() => window.location.assign('/register')}
                 >
                   Sign Up
                 </button>
